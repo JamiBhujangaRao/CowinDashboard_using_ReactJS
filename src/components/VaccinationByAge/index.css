@@ -1,0 +1,9 @@
+responsive-container {
+  display: flex;
+  flex-direction: column;
+  margin-left: 10vw;
+}
+.reponsive-title {
+  font-size: 25px;
+  color: #cbd5e1;
+}

@@ -1,0 +1,12 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+.responsive-container {
+  margin-left: 10vw;
+}
+.reponsive-title {
+  font-size: 25px;
+  color: #cbd5e1;
+}
